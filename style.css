@@ -1,0 +1,66 @@
+.a{
+    color: yellow;
+}
+h1{
+    text-align: center;
+}
+*{
+    width: 1220px;
+}
+
+body {
+    background-color: #CD5D5D;
+}
+.q{
+    color: white;
+}
+.navbar{
+    
+}
+h2{
+    margin-top: 113px;
+    margin-left: 166px;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+ul{
+    display: flex;
+    list-style: none;
+}
+.L{
+    font-size:30px;
+}
+
+
+
+
+.tort{
+    background-color: #010101;
+        width: 299px;
+    color: white;
+    height: 196px;
+    padding: 15px;
+    height:  280px;
+    
+}
+
+
+
+.tort p {
+    width: 300px;
+    height: 300px;
+}
+
+
+.tort img {
+    width: 300px;
+}
+
+
+.wrapp {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-left: 80px;
+}
